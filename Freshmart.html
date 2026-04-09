@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fresh Cart</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+                                        /* css */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .nav1 {
+            height: 20px;
+            width: 100%;
+            display: flex;
+            background-color: antiquewhite;
+            justify-content: space-between;
+        }
+
+        .he1 {
+            height: inherit;
+            /* width: 50%; */
+            font-size: 15px;
+            align-items: center;
+            justify-content: left;
+        }
+
+        .lang {
+            height: inherit;
+            /* width: 50%; */
+           display: flex;
+           justify-content: space-between;
+        }
+
+        select {
+            background-color: antiquewhite;
+            border-color: antiquewhite;
+        }
+
+        .nav2 {
+            height: 200px;
+            width: 100%;
+            /* display: flex; */
+
+
+        }
+
+        .logo {
+            padding-top: 30px;
+            padding-left: 20px;
+            font-size: 40px;
+            font-weight: 600;
+            padding-right: 20px;
+            display: flex;
+            
+        }
+
+        .search {
+
+            width: 500px;
+            height: 30px;
+            border-radius: 7px;
+            background-color: white;
+            color: gray;
+            margin-right: 10px;
+        }
+
+        .location {
+            background-color: white;
+            height: 30px;
+            width: 100px;
+            border-radius: 7px;
+            color: gray;
+        }
+
+        .departments {
+            background-color: green;
+            color: white;
+            padding-top: 7px;
+            margin-left: 20px;
+            padding-right: 7px;
+            border-radius: 7px;
+            height: 30px;
+            width: 200px;
+        }
+
+        #dep {
+            background-color: white;
+            border-color: white;
+        }
+
+        .background {
+            height: 50vh;
+            width: 100%;
+            background-image: url(vege.jpg);
+            background-position: center;
+            background-size: cover;
+        }
+
+        .yb {
+            background-color: yellow;
+            height: 25px;
+            width: 300px;
+            font-size: 15px;
+            border-radius: 20px;
+
+            margin-top: 10vh;
+            margin-left: 70px;
+        }
+
+        .ht1 {
+            font-size: 60px;
+            font-weight: 700;
+            padding-left: 70px;
+            color: white;
+        }
+
+        .ht2 {
+            font-size: 20px;
+            color: gray;
+            padding-left: 70px;
+        }
+
+        .shop {
+            background-color: black;
+            color: white;
+            border-radius: 3px;
+            margin-left: 70px;
+        }
+
+        .cat {
+            font-size: 30px;
+            font-weight: 700;
+        }
+
+        td {
+            border: 2px solid gray;
+            border-radius: 5px;
+
+        }
+
+        .i1 {
+            height: 100px;
+            width: 100px;
+            align-items: center;
+        }
+
+        p {
+            color: gray;
+        }
+
+        .bg1 {
+            height: inherit;
+            width: 50%;
+            background-image: url(vege.jpg);
+            background-position: center;
+            background-size: cover;
+            padding-left: 10px;
+            padding-right: 10px;
+        }
+
+        .bg2 {
+            height: inherit;
+            width: 50%;
+            background-image: url(vege.jpg);
+            background-position: center;
+            background-size: cover;
+            padding-right: 10px;
+        }
+
+        .ht3 {
+            font-size: 50px;
+            font-weight: 400;
+            padding-left: 70px;
+            color: white;
+        }
+
+        span {
+            color: gray;
+            text-decoration: line-through;
+        }
+
+        .sa {
+
+            margin-bottom: 3px;
+            height: 20px;
+            width: 30px;
+            background-color: red;
+            color: white;
+            margin: 7px;
+
+        }
+
+        .pe {
+            align-items: center;
+            height: 20px;
+            width: 30px;
+            background-color: green;
+            color: white;
+            margin: 7px;
+
+        }
+
+        .offer {
+            align-items: center;
+            height: 20px;
+            width: 150px;
+            background-color: red;
+            color: white;
+            margin-bottom: 3px;
+            margin: 7px;
+
+        }
+
+        img {
+            height: 100px;
+            width: 150px;
+            align-items: center;
+        }
+
+        .hot {
+            align-items: center;
+            height: 20px;
+            width: 30px;
+            background-color: red;
+            color: white;
+            margin-bottom: 3px;
+            margin: 7px;
+
+        }
+
+        .p1 {
+            color: gray;
+        }
+
+        .add {
+            background-color: green;
+            color: white;
+            border: none;
+            padding: 7px 17px;
+            margin-left: 170px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+
+        .fw {
+            height: 50px;
+            width: 50px;
+            font-size: 30px;
+        }
+
+        .ht4 {
+            font-size: 25px;
+            font-weight: 600;
+        }
+
+        .sm {
+            font-size: 15px;
+            color: gray;
+        }
+
+        .nb {
+            border: none;
+
+            padding-right: 45px;
+        }
+
+        .end {
+            background-color: antiquewhite;
+        }
+
+        .pro {
+            border-top: 1px solid black;
+            border-bottom: 1px solid black;
+            display: flex;
+            align-items: center;
+            height: 70px;
+            font-size: 30px;
+            font-weight: 700;
+            justify-content: space-between;
+        }
+
+        .partner {
+            /* width: 50%; */
+            height: inherit;
+        }
+
+        .brand {
+            height: 30px;
+            width: 80px;
+
+        }
+
+        .app {
+            /* width: 50%; */
+            height: inherit;
+            display: flex;
+           
+
+        }
+
+        .app1 {
+            height: 40px;
+            width: 150px;
+
+            align-content: center;
+            justify-content: center;
+        }
+
+        .eline {
+            height: 70px;
+            width: 100%;
+            display: flex;
+            color: gray;
+            font-size: 25px;
+            display: flex;
+        }
+
+        .info {
+            height: inherit;
+            width: 50%;
+        }
+
+        .follow {
+            height: inherit;
+            width: 50%;
+            display: flex;
+            justify-content: right;
+        }
+        .box-main{
+            height: 100vh;
+            width: 100%;
+            
+            display: flex;
+            flex-wrap: wrap;
+        }
+        .box{
+            height: 300px;
+            width: 300px;
+            border: 2px solid gray;
+            border-radius: 7px;
+        }
+        .navb{
+           
+            display: flex;
+        }
+        .set{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 30px;
+        }
+    </style>
+</head>
+
+<body>
+                                            <!-- navigation bar -->
+    <nav>
+        <div class="nav1">
+            <div class="he1">Super Value Deals - Save more with coupons</div>
+            <div class="lang">
+                <select name="" id="">
+                    <option value="">English</option>
+                    <option value="">Gujarati</option>
+                </select>
+            </div>
+        </div>
+        <div class="nav2">
+            <div class="set">
+            <div class="logo"> <i class="fa-solid fa-cart-shopping" style="color: rgb(18, 131, 37);"></i>FreshCart
+                <button class="search">Search For Products
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    <i class="fa-solid fa-magnifying-glass" style="color: rgb(0, 0, 0);"></i></button><button
+                    class="location"><i class="fa-solid fa-location-dot"
+                        style="color: rgb(163, 176, 198);"></i>Location</button>
+            </div>
+            <div><i class="fa-regular fa-heart" style="color: rgb(23, 4, 10);"></i>
+                            <i class="fa-regular fa-user" style="color: rgb(23, 4, 10);"></i>
+                            <i class="fa-regular fa-bag-shopping" style="color: rgb(23, 4, 10);"></i>
+                        </div>
+                        </div>
+            <button class="departments"><i class="fa-solid fa-cube" style="color: rgb(255, 251, 251);"></i>All
+                Departments</button> &nbsp;&nbsp;
+            <select name="" id="dep">
+                <option value="">Homes </option>
+            </select> &nbsp;&nbsp;
+            <select name="" id="dep">
+                <option value="">Shop </option>
+            </select> &nbsp;&nbsp;
+            <select name="" id="dep">
+                <option value="">Stores </option>
+            </select> &nbsp;&nbsp;
+            <select name="" id="dep">
+                <option value="">Mega Menu</option>
+            </select> &nbsp;&nbsp;
+            <select name="" id="dep">
+                <option value="">Pages</option>
+            </select> &nbsp;&nbsp;
+            <select name="" id="dep">
+                <option value="">Account</option>
+            </select> &nbsp;&nbsp; Dashboard &nbsp;&nbsp; Docs
+        </div>
+
+    </nav>
+                                <!-- attractive advertisment -->
+    <div class="main">
+        <div class="background">
+            <button class="yb">Free Shipping - orders over $100</button>
+            <div class="ht1">Free Shipping on<br>orders over $100 </div>
+            <div class="ht2">Free Shipping to First-time Customers Only.After<br>promotions and discounts are applied.
+            </div>
+            <button class="shop">Shop Now -></button>
+        </div>
+    </div>
+                            <!-- products -->
+    <div class="cat">Featured Categories</div>
+    <table height="150px" width="100%">
+        <tr>
+            <td height="inherit" width="16%">
+                <center><img src="dyper.png" alt="" class="i1">
+                    <p>Baby Care</p>
+                </center>
+            </td>
+            <td height="inherit" width="16%">
+                <center><img src="fish.png" alt="" class="i1">
+                    <p>Chicke Meat and Fish </p>
+                </center>
+            </td>
+            <td height="inherit" width="16%">
+                <center><img src="surf.png" alt="" class="i1">
+                    <p>Cleaning Essentials </p>
+                </center>
+            </td>
+            <td height="inherit" width="16%">
+                <center><img src="pedigre.png" alt="" class="i1">
+                    <p>Pet Care </p>
+                </center>
+            </td>
+            <td height="inherit" width="16%">
+                <center><img src="veget.png" alt="" class="i1">
+                    <p>Fruits & Vegetables </p>
+                </center>
+            </td>
+            <td height="inherit" width="16%">
+                <center><img src="cold.png" alt="" class="i1">
+                    <p>Fruits & Vegetables</p>
+                </center>
+            </td>
+        </tr>
+    </table>
+                            <!-- great deals -->
+    <table height="170px" width="100%">
+        <tr>
+            <td height="inherit" width="50%" class="bg1">
+                <div class="ht3">Fruits & Vegetables</div>
+                <div class="ht2">Get upto 30% off</div>
+                <button class="shop">Shop Now</button>
+
+
+            </td>
+            <td height="inherit" width="50%" class="bg2">
+                <div class="ht3">Freshly Baked Buns</div>
+                <div class="ht2">Get upto 25% off</div>
+                <button class="shop">Shop Now</button>
+
+            </td>
+        </tr>
+                                    <!-- More products -->
+    </table>
+    <div class="cat">Popular Products</div>
+    <div class="box-main">
+        <div class="box">
+            <div class="sa">sale</div>
+                <div class="pe">10%</div>
+               <center><img src="https://www.bbassets.com/media/uploads/p/l/264456_7-haldirams-namkeen-bhujia-sev.jpg" alt="" style="height: 115px;"></center>
+                <p class="p1">Snacks & Munchies</p>
+                <h3>Haldiram's Sev Bhujiya</h3>
+                <i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i><i class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59);"></i><i class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59);"></i><i class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59);"></i><i class="fa-solid fa-star-half"
+                    style="color: rgb(255, 212, 59);"></i>4.3(4)
+                <h3>$21.6 <span>$24.00</span> </h3>
+            
+                <button class="add" align="right">+Add</button>
+        </div>
+        <div class="box">
+            <center><img src="https://m.media-amazon.com/images/I/71FdsXhyfBL._AC_UF894,1000_QL80_.jpg" alt="" style="height: 175px;"></center>
+                <p class="p1">Bakery & Biscuits</p>
+                <h3>NutriChoice Digestive</h3>
+                <i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i><i class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59);"></i><i class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59);"></i><i class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59);"></i><i class="fa-solid fa-star-half"
+                    style="color: rgb(255, 212, 59);"></i>4.3(4)
+                <h3>$24 <span>$24.00</span> </h3>
+                
+                <button class="add">+Add</button>
+        </div>
+        <div class="box">
+            <div class="offer">Buy 1 Get 1 $4.00 Off</div>
+                <center>                <img src="https://rukmini1.flixcart.com/image/1500/1500/xif0q/chocolate/3/u/c/191-3-5-star-chocolate-home-1-cadbury-original-imahd8gkeeyxhgsn.jpeg?q=70" alt="" style="height: 145px;" align="center"></center>
+
+                <p class="p1">Bakery & Biscuits</p>
+                <h3>Cadbury 5 star Chocolate</h3>
+                <i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i><i class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59);"></i><i class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59);"></i><i class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59);"></i><i class="fa-solid fa-star-half"
+                    style="color: rgb(255, 212, 59);"></i>4.3(4)
+                <h3>$35 <span>$35.00</span> </h3>
+                <button class="add" align="right">+Add</button>
+        </div>
+        <div class="box">
+            <div class="hot">Hot</div>
+                <div class="pe">40%</div>
+                <center><img src="https://m.media-amazon.com/images/I/711vAJ8fWlL.jpg" alt="" style="height: 115px;"></center>
+                <p class="p1">Snacks & Munchies</p>
+                <h3>Onion flavour Potato</h3>
+                <i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i><i class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59);"></i><i class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59);"></i><i class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59);"></i><i class="fa-solid fa-star-half"
+                    style="color: rgb(255, 212, 59);"></i>4.3(4)
+                <h3>$3 <span>$5.00</span> </h3>
+                <button class="add" align="right">+Add</button>
+        </div>
+        <div class="box">
+             <div class="pe">35%</div>
+                <center>                <img src="https://www.bbassets.com/media/uploads/p/l/100169324_3-act-ii-instant-popcorn-classic-salted.jpg" alt="" style="height: 145px;" align="center"></center>
+
+                <p class="p1">Instant Foods</p>
+                <h3>Salted Instant Popcorn</h3>
+                <i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i><i class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59);"></i><i class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59);"></i><i class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59);"></i><i class="fa-solid fa-star-half"
+                    style="color: rgb(255, 212, 59);"></i>4.3(4)
+                <h3>$11.7 <span>$18.00</span> </h3>
+                <button class="add" align="right">+Add</button>
+
+        </div>
+        <div class="box">
+            <div class="offer">Buy 1 Get 1 $4.00 Off</div>
+                 <center>                <img src="https://rukmini1.flixcart.com/image/1500/1500/xif0q/chocolate/3/u/c/191-3-5-star-chocolate-home-1-cadbury-original-imahd8gkeeyxhgsn.jpeg?q=70" alt="" style="height: 145px;" align="center"></center>
+
+                <p class="p1">bakery & Biscuits</p>
+                <h3>Cadbury 5 Star Chocolate</h3>
+                <i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i><i class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59);"></i><i class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59);"></i><i class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59);"></i><i class="fa-solid fa-star-half"
+                    style="color: rgb(255, 212, 59);"></i>4.3(4)
+                <h3>$35 <span>$35.00</span> </h3>
+                <button class="add" align="right">+Add</button>
+        </div>
+        <div class="box">
+            <div class="sa">sale</div>
+                <div class="pe">10%</div>
+                <center><img src="https://www.bbassets.com/media/uploads/p/l/264456_7-haldirams-namkeen-bhujia-sev.jpg" alt="" style="height: 115px;"></center>
+                <p class="p1">Snacks & Munchies</p>
+                <h3>Haldiram's Sev Bhujiya</h3>
+                <i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i><i class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59);"></i><i class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59);"></i><i class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59);"></i><i class="fa-solid fa-star-half"
+                    style="color: rgb(255, 212, 59);"></i>4.3(4)
+                <h3>$21.6 <span>$24.00</span> </h3>
+                <button class="add" align="right">+Add</button>
+        </div>
+        <div class="box"><div class="pe">40%</div>
+                <center><img src="https://m.media-amazon.com/images/I/51olkvGcdKL.jpg" alt="" style="height: 145px;"></center>
+                <p class="p1">Dairy Bread & Eggs</p>
+                <h3>Blueberry Greek Yogurt</h3>
+                <i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i><i class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59);"></i><i class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59);"></i><i class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59);"></i><i class="fa-solid fa-star-half"
+                    style="color: rgb(255, 212, 59);"></i>4.3(4)
+                <h3>$14.4 <span>$24.00</span> </h3>
+                <button class="add" align="right">+Add</button>
+            </div>
+        <div class="box"> <center><img src="https://cdn.shopify.com/s/files/1/0523/9934/1736/products/8901063401136.png?v=1633933752" alt="" style="height: 175px;"></center>
+                <p text color="gray">Dairy Product</p>
+                <h3>Britania Cheese</h3>
+                <i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i><i class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59);"></i><i class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59);"></i><i class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59);"></i><i class="fa-solid fa-star-half"
+                    style="color: rgb(255, 212, 59);"></i>4.3(4)
+                <h3>$21.6 <span>$24.00</span> </h3>
+                <button class="add" align="right">+Add</button>
+            </div>
+        <div class="box">
+            <div class="pe">15%</div>
+                <center><img src="https://cdn.shopaccino.com/edible-smart/products/71ihs-gv-mlsl1500-983253_l.jpg?v=681" alt="" style="height: 145px;"></center>
+                <p text color="gray">Snacks</p>
+                <h3>Corn flakes</h3>
+                <i class="fa-solid fa-star" style="color: rgb(255, 212, 59);"></i><i class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59);"></i><i class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59);"></i><i class="fa-solid fa-star"
+                    style="color: rgb(255, 212, 59);"></i><i class="fa-solid fa-star-half"
+                    style="color: rgb(255, 212, 59);"></i>4.3(4)
+                <h3>$21.6 <span>$24.00</span> </h3>
+                <button class="add" align="right">+Add</button>
+        </div>
+    </div>
+                                        <!-- Features -->
+    <table height="170px" width="100%">
+        <tr>
+            <td height="inherit" width="25%" class="nb">
+                <div class="fw"><i class="fa-regular fa-clock" style="color: rgb(32, 140, 41);"></i></div>
+                <div class="ht4">10 minute grocery now</div>
+                <div class="sm">Get your order delivered to your door step at <br> the earliest from Freshcart pickup
+                    stores<br>near you.</div>
+            </td>
+            <td height="inherit" width="25%" class="nb">
+                <div class="fw"><i class="fa-regular fa-gifts" style="color: rgb(13, 79, 23);"></i></div>
+                <div class="ht4">Best Prices & Offer</div>
+                <div class="sm">Cheaper prices than your local supermarket, <br>great cashback offer to top it off ,Get
+                    some <br>prices & offers.</div>
+            </td>
+            <td height="inherit" width="25%" class="nb">
+                <div class="fw"><i class="fa-regular fa-box-open" style="color: rgb(32, 140, 41);"></i></div>
+                <div class="ht4">Wide Assortment</div>
+                <div class="sm">Choose from 5000+ products across food,personal care,household,bakery,veg and non-veg &
+                    other categories</div>
+            </td>
+            <td height="inherit" width="25%" class="nb">
+                <div class="fw"><i class="fa-regular fa-arrows-rotate" style="color: rgb(13, 79, 23);"></i></div>
+                <div class="ht4">Easy Return</div>
+                <div class="sm">Not satisfied with a product?Return it at the doorstep & get a refund within hours.No
+                    questions asked policy.</div>
+            </td>
+        </tr>
+    </table>
+                        <!-- Ending -->
+    <div class="end">
+        <table>
+            <tr>
+                <td class="nb">
+                    <div class="ht4">Categories</div>
+                    <div class="sm">Vegetables & Fruits</div>
+                    <div class="sm">Breakfast & instant food</div>
+                    <div class="sm">Bakery & Biscuits</div>
+                    <div class="sm">Atta,rice & dal</div>
+                    <div class="sm">Sauces & spreads</div>
+                    <div class="sm">Organic & gourmet</div>
+                    <div class="sm">Baby care</div>
+                    <div class="sm">Cleaning essentials</div>
+                    <div class="sm">personal care</div>
+                </td>
+                <td class="nb">
+                    <div class="sm">Dairy,bread & eggs</div>
+                    <div class="sm">Cold drinks & juices</div>
+                    <div class="sm">Tea,coffe & drinks</div>
+                    <div class="sm">Masala,oil & more</div>
+                    <div class="sm">Chicken,meat & fish</div>
+                    <div class="sm">Paan corner </div>
+                    <div class="sm">Pharma & wellness</div>
+                    <div class="sm">Home & office</div>
+                    <div class="sm">Pet care</div>
+                </td>
+                <td class="nb">
+                    <div class="ht4">Get to know us</div>
+                    <div class="sm">Company</div>
+                    <div class="sm">About</div>
+                    <div class="sm">Blog</div>
+                    <div class="sm">Help Center</div>
+                    <div class="sm">Our Value</div>
+                </td>
+                <td class="nb">
+                    <div class="ht4">For Customer</div>
+                    <div class="sm">Payments</div>
+                    <div class="sm">Shipping</div>
+                    <div class="sm">Product Returns</div>
+                    <div class="sm">FAQ</div>
+                    <div class="sm">Shop Chechout</div>
+                </td>
+                <td class="nb">
+                    <div class="ht4">Become a Shopper</div>
+                    <div class="sm">Shopper Opportunities</div>
+                    <div class="sm">Become a Shopper</div>
+                    <div class="sm">Earninga</div>
+                    <div class="sm">Ideas & Guides</div>
+                    <div class="sm">New Retailers</div>
+
+                </td>
+                <td class="nb">
+                    <div class="ht4">Freshcart programs</div>
+                    <div class="sm">Freshcart Program</div>
+                    <div class="sm">Gift Cards</div>
+                    <div class="sm">Promos & Coupons</div>
+                    <div class="sm">Freshcart Ads</div>
+                    <div class="sm">Careers</div>
+
+                </td>
+            </tr>
+        </table>
+                                    <!-- Payment partners -->
+        <div class="pro">
+            <div class="partner">Payment Partners <img src="Amazon-Logo.png" alt="" class="brand"><img
+                    src="MasterCard_Logo.svg.png" alt="" class="brand"><img src="paypal.png" alt="" class="brand"><img
+                    src="Visa_Inc._logo_(2005–2014).svg" alt="" class="brand"></div>
+            <div class="app">Get deliveries with freshcart <img src="app.png" alt=""
+                    class="app1"></div>
+        </div>
+                                <!-- copyrights -->
+        <div class="eline">
+            <div class="info">@ 2022-2025 Freshcart eCommerce HTML,Template.All right reserved.Power by Codescandy</div>
+            <div class="follow">Follow us on &nbsp;&nbsp; <i class="fa-brands fa-facebook"
+                    style="color: rgb(21, 27, 123);"></i> &nbsp; &nbsp; <i class="fa-brands fa-twitter"
+                    style="color: rgb(21, 27, 123);"></i> &nbsp; &nbsp; <i class="fa-brands fa-square-instagram"
+                    style="color: rgb(212, 16, 74);"></i> &nbsp; &nbsp; </div>
+        </div>
+    </div>
+
+
+</body>
+
+</html>
